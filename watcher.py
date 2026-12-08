@@ -86,6 +86,8 @@ def start_watcher() -> str:
         USER_PLIST.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(PROJECT_PLIST, USER_PLIST)
         domain = f"gui/{uid()}"
+        # A disabled agent makes bootstrap fail with "Input/output error".
+        subprocess.run(["launchctl", "enable", launch_label()], capture_output=True)
         subprocess.run(["launchctl", "bootout", launch_label()], capture_output=True)
         result = subprocess.run(
             ["launchctl", "bootstrap", domain, str(USER_PLIST)],
