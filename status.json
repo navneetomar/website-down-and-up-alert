@@ -2,14 +2,9 @@
   "site_url": "https://elibrary.sansad.in",
   "up": true,
   "detail": "HTTP 200",
-  "checked_at": "2026-12-11T04:22:02+00:00",
+  "checked_at": "2026-12-11T21:05:55+00:00",
   "checks": 288,
   "history": [
-    {
-      "at": "2026-10-03T08:02:25+00:00",
-      "up": true,
-      "detail": "HTTP 200"
-    },
     {
       "at": "2026-10-03T13:17:06+00:00",
       "up": true,
@@ -1442,6 +1437,11 @@
     },
     {
       "at": "2026-12-11T04:22:02+00:00",
+      "up": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "at": "2026-12-11T21:05:55+00:00",
       "up": true,
       "detail": "HTTP 200"
     }
