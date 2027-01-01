@@ -1,10 +1,5 @@
 [
   {
-    "at": "2026-10-17T22:21:27+00:00",
-    "up": false,
-    "detail": "<urlopen error timed out>"
-  },
-  {
     "at": "2026-10-18T00:07:28+00:00",
     "up": false,
     "detail": "<urlopen error timed out>"
@@ -1436,6 +1431,11 @@
   },
   {
     "at": "2027-01-01T03:59:54+00:00",
+    "up": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "at": "2027-01-01T12:22:51+00:00",
     "up": true,
     "detail": "HTTP 200"
   }
